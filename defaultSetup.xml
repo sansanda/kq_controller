@@ -1,0 +1,43 @@
+<!DOCTYPE MeasureSetupFile>
+<MeasureSetup filePath="c:/users/eric/desktop/default setup.xml" isSaved="1">
+ <InstrumentsSetup>
+  <DUTReference>Default reference</DUTReference>
+  <Keithley2410Setup>
+   <name>setup default name</name>
+   <idn>default IDN</idn>
+   <reference>Keithley 2410 GPIB Addr</reference>
+   <gpibAddr>30</gpibAddr>
+   <Keithley2410MeasureParameters>
+    <ReadbackVoltage>0</ReadbackVoltage>
+    <VoltageName>Voltage</VoltageName>
+    <MeasureCurrent>1</MeasureCurrent>
+    <CurrentName>Current</CurrentName>
+    <CurrentMeasureRange>0</CurrentMeasureRange>
+    <CollectTimestamps>0</CollectTimestamps>
+    <Integration>2</Integration>
+    <FilterType>0</FilterType>
+    <FilterCount>0</FilterCount>
+   </Keithley2410MeasureParameters>
+   <Keithley2410SourceParameters>
+    <StartVoltage>0</StartVoltage>
+    <StopVoltage>100</StopVoltage>
+    <NumberOfPoints>101</NumberOfPoints>
+    <CurrentCompliance>1e-06</CurrentCompliance>
+    <SweepDelay>0</SweepDelay>
+   </Keithley2410SourceParameters>
+  </Keithley2410Setup>
+  <QuadTech7600Setup>
+   <name>setup default name</name>
+   <idn>default IDN</idn>
+   <reference>Quadtech 7600 GPIB Addr</reference>
+   <gpibAddr>15</gpibAddr>
+   <PrimaryParameter>0</PrimaryParameter>
+   <SecondaryParameter>0</SecondaryParameter>
+   <Frequency>1e+06</Frequency>
+   <VoltageAmplitude>0.5</VoltageAmplitude>
+   <DelayTime>0</DelayTime>
+   <MeasureAccuracy>1</MeasureAccuracy>
+   <AverageMeasures>8</AverageMeasures>
+  </QuadTech7600Setup>
+ </InstrumentsSetup>
+</MeasureSetup>
